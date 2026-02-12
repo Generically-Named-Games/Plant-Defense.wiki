@@ -18,7 +18,7 @@
 3. Run `git commit -m <DESCRIPTIVE MSG>` to create a new version of the project with your added files. Please replace <DESCRIPTIVE MSG> with a message briefly explaining what you're adding/changing/removing.
 
 ## Artists
-You can now submit your version to the online "source-of-truth" for the project using `git push`.
+You can now submit your version to the project's GitHub using `git push`.
 
 ## Programmers
 Changes or additions to code can cause merge conflicts if not handled correctly. You have a few additional steps!
