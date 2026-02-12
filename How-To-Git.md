@@ -1,6 +1,6 @@
 # Installing & Setting Up Git
 1. Download git for your operating system: https://git-scm.com/install/
-2. Run the git installer. Configure as desired
+2. Run the git installer. Please ensure you select **nano** as your editor when asked to select an editor
 3. Open a terminal (you can do this by hitting the Windows key, and typing in "Terminal")
 4. Run `git config --global user.name "<YOUR NAME>"`. **NOTE:** Please replace <YOUR NAME> with your name!
 5. Run `git config --global user.email "<YOUR EMAIL>"`. **NOTE:** Please replace <YOUR EMAIL> with an email! If you don't want to use a personal email, you can use one provided to you by GitHub in **Settings > Emails**. It will resemble something like **145073726+spencrc@users.noreply.github.com**!
